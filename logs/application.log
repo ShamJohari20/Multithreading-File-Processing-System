@@ -1,0 +1,18 @@
+[2026-06-07 17:50:48] INFO : pool-1-thread-1 started processing sample1.txt
+[2026-06-07 17:50:48] INFO : pool-1-thread-3 started processing sample3.txt
+[2026-06-07 17:50:48] INFO : pool-1-thread-2 started processing sample2.txt
+[2026-06-07 17:50:48] INFO : Output written successfully for sample3.txt
+[2026-06-07 17:50:48] INFO : Output written successfully for sample2.txt
+[2026-06-07 17:50:48] INFO : sample3.txt processed successfully
+[2026-06-07 17:50:48] INFO : Output written successfully for sample1.txt
+[2026-06-07 17:50:48] INFO : sample2.txt processed successfully
+[2026-06-07 17:50:49] INFO : sample1.txt processed successfully
+[2026-06-07 18:22:14] INFO : pool-1-thread-1 started processing sample1.txt
+[2026-06-07 18:22:14] INFO : pool-1-thread-3 started processing sample3.txt
+[2026-06-07 18:22:14] INFO : pool-1-thread-2 started processing sample2.txt
+[2026-06-07 18:22:14] INFO : Output written successfully for sample2.txt
+[2026-06-07 18:22:14] INFO : Output written successfully for sample3.txt
+[2026-06-07 18:22:14] INFO : Output written successfully for sample1.txt
+[2026-06-07 18:22:14] INFO : sample3.txt processed successfully
+[2026-06-07 18:22:14] INFO : sample2.txt processed successfully
+[2026-06-07 18:22:14] INFO : sample1.txt processed successfully
